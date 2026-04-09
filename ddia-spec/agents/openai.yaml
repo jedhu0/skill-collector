@@ -1,0 +1,3 @@
+interface:
+  display_name: "DDIA Spec"
+  short_description: "Chinese DDIA-grounded architecture review skill for data-intensive systems."
